@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Investor Miracle – Web3 Investor &amp; Builder | MUSICOLOGIST ➠ Crypto Trader ➠ WEB3 ENTHUSIAST">
+    <title>Investor Miracle</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap');
+        
+        body {
+            font-family: 'Inter', system_ui, sans-serif;
+        }
+        
+        .heading-font {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+
+        .hero-name {
+            font-size: clamp(2.8rem, 9vw, 5rem);
+            line-height: 1.05;
+        }
+
+        .social-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .social-card:hover {
+            transform: translateY(-8px) scale(1.03);
+            box-shadow: 0 30px 60px -15px rgb(0 0 0 / 0.2);
+        }
+
+        .profile-img {
+            transition: all 0.4s ease;
+        }
+        
+        .profile-img:hover {
+            transform: scale(1.08);
+            box-shadow: 0 20px 40px -10px rgb(0 0 0 / 0.3);
+        }
+
+        /* Professional background canvas */
+        #chart-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            opacity: 0.08;
+            pointer-events: none;
+        }
+    </style>
+</head>
+<body class="bg-white text-zinc-900 min-h-screen overflow-x-hidden">
+
+    <!-- Enhanced Candlestick Chart Background -->
+    <canvas id="chart-bg"></canvas>
+
+    <!-- Top Bar -->
+    <div class="fixed top-0 left-0 right-0 bg-white/90 backdrop-blur-lg border-b border-zinc-200 z-50">
+        <div class="max-w-xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-x-3">
+                <div class="w-8 h-8 bg-gradient-to-br from-black to-zinc-800 rounded-2xl flex items-center justify-center text-white text-xl font-bold">IM</div>
+                <span class="heading-font text-2xl font-semibold tracking-tight">Investor Miracle</span>
+            </div>
+            <div class="flex items-center gap-x-2 bg-emerald-50 text-emerald-700 text-xs font-semibold px-4 h-8 rounded-3xl">
+                <div class="w-2 h-2 bg-emerald-500 rounded-full animate-pulse"></div>
+                GM • Active • Let's Work
+            </div>
+        </div>
+    </div>
+
+    <div class="max-w-xl mx-auto pt-20 pb-24 px-6">
+
+        <!-- Hero -->
+        <div class="text-center pt-8 pb-12">
+            <a href="https://x.com/InvestorMira" target="_blank" rel="noopener noreferrer">
+                <img src="https://pbs.twimg.com/profile_images/2015763479169323008/OOZJFuue.jpg" 
+                     alt="Investor Miracle"
+                     class="profile-img mx-auto w-28 h-28 rounded-3xl object-cover border-4 border-white shadow-2xl">
+            </a>
+            
+            <h1 class="hero-name heading-font font-semibold tracking-tighter mt-8 mb-2">
+                Investor Miracle
+            </h1>
+            <p class="text-xl text-zinc-600 font-medium">
+                Web3 Investor • DeFi Strategist • Builder
+            </p>
+
+            <p class="mt-6 text-[17px] font-medium text-zinc-700 flex flex-wrap justify-center gap-x-3 gap-y-1">
+                <span>MUSICOLOGIST ➠</span>
+                <span>Crypto Trader ➠</span>
+                <span class="text-emerald-600">WEB3 🔰 ENTHUSIAST</span>
+            </p>
+            
+            <p class="mt-8 text-[17px] leading-relaxed text-zinc-600 max-w-sm mx-auto">
+                Navigating the decentralized economy. Discovering alpha. Building the future of finance.
+            </p>
+
+            <div class="mt-6 inline-flex items-center justify-center gap-2 bg-white border border-zinc-200 rounded-3xl px-8 py-3 text-sm font-medium text-zinc-700 shadow-sm">
+                <span class="text-emerald-500">🌞 GM</span>
+                <span class="text-zinc-400">•</span>
+                <span>Let's work together</span>
+                <span class="text-zinc-400">•</span>
+                <span class="flex items-center gap-1">
+                    <span class="relative flex h-2 w-2">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                    </span>
+                    I'm active
+                </span>
+            </div>
+        </div>
+
+        <!-- Social Links -->
+        <div class="space-y-4">
+            <a href="https://x.com/InvestorMira" target="_blank" rel="noopener noreferrer"
+               class="social-card group flex items-center gap-5 bg-white border border-zinc-200 rounded-3xl px-6 py-5">
+                <div class="w-12 h-12 bg-black rounded-2xl flex items-center justify-center text-white text-4xl flex-shrink-0">
+                    𝕏
+                </div>
+                <div class="flex-1 min-w-0">
+                    <div class="font-semibold text-xl">@InvestorMira</div>
+                    <div class="text-zinc-500 text-sm">X • Real-time alpha</div>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square text-2xl text-black/30"></i>
+            </a>
+
+            <a href="https://discord.com" target="_blank" rel="noopener noreferrer"
+               class="social-card group flex items-center gap-5 bg-white border border-zinc-200 rounded-3xl px-6 py-5">
+                <div class="w-12 h-12 bg-[#5865F2] rounded-2xl flex items-center justify-center text-white flex-shrink-0">
+                    <i class="fa-brands fa-discord text-4xl"></i>
+                </div>
+                <div class="flex-1 min-w-0">
+                    <div class="font-semibold text-xl">investormiracle</div>
+                    <div class="text-zinc-500 text-sm">Discord Community</div>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square text-2xl text-black/30"></i>
+            </a>
+
+            <a href="https://t.me/miracleex" target="_blank" rel="noopener noreferrer"
+               class="social-card group flex items-center gap-5 bg-white border border-zinc-200 rounded-3xl px-6 py-5">
+                <div class="w-12 h-12 bg-[#229ED9] rounded-2xl flex items-center justify-center text-white flex-shrink-0">
+                    <i class="fa-brands fa-telegram-plane text-4xl"></i>
+                </div>
+                <div class="flex-1 min-w-0">
+                    <div class="font-semibold text-xl">@miracleex</div>
+                    <div class="text-zinc-500 text-sm">Telegram</div>
+                </div>
+                <i class="fa-solid fa-arrow-up-right-from-square text-2xl text-black/30"></i>
+            </a>
+        </div>
+
+        <!-- Web3 Bio Section -->
+        <div class="mt-12 bg-white border border-zinc-200 rounded-3xl p-8">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="px-4 py-1.5 bg-emerald-100 text-emerald-700 text-xs font-semibold rounded-2xl">WEB3 NATIVE</div>
+            </div>
+            
+            <h2 class="text-3xl heading-font font-semibold tracking-tight mb-6 leading-none">
+                Blending Music, Code &amp; Crypto
+            </h2>
+            
+            <p class="text-[17px] leading-relaxed text-zinc-600">
+                Musicologist by passion. Crypto trader by strategy. Web3 builder by conviction.<br>
+                Active moderator in coding communities, chasing real alpha in DeFi, and turning ideas into on-chain reality.
+            </p>
+
+            <div class="mt-10">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="px-4 py-1.5 bg-violet-100 text-violet-700 text-xs font-semibold rounded-2xl">MY VIBE</div>
+                </div>
+                <div class="flex flex-wrap gap-3">
+                    <div class="px-6 py-2 bg-zinc-100 text-zinc-700 text-sm font-medium rounded-3xl">Coding Community</div>
+                    <div class="px-6 py-2 bg-zinc-100 text-zinc-700 text-sm font-medium rounded-3xl">Moderator</div>
+                    <div class="px-6 py-2 bg-zinc-100 text-zinc-700 text-sm font-medium rounded-3xl">Musicologist</div>
+                    <div class="px-6 py-2 bg-zinc-100 text-zinc-700 text-sm font-medium rounded-3xl">Crypto Trader</div>
+                    <div class="px-6 py-2 bg-zinc-100 text-zinc-700 text-sm font-medium rounded-3xl">Web3 Builder</div>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-3 gap-4 mt-10 text-center">
+                <div>
+                    <div class="text-3xl font-semibold">∞</div>
+                    <div class="text-xs text-zinc-500 mt-1">Alpha Horizon</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-semibold">L2 + RWA</div>
+                    <div class="text-xs text-zinc-500 mt-1">Core Thesis</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-semibold">DAO</div>
+                    <div class="text-xs text-zinc-500 mt-1">Governance</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="mt-16 text-center">
+            <div class="text-xs text-zinc-500">
+                © <span id="year"></span> Investor Miracle • All Rights Reserved
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // === ENHANCED MOVING CANDLESTICK CHART WITH NUMBERS + COIN LOGOS ===
+        function createCandlestickBackground() {
+            const canvas = document.getElementById('chart-bg');
+            const ctx = canvas.getContext('2d');
+            
+            let width, height;
+            function resizeCanvas() {
+                width = window.innerWidth;
+                height = window.innerHeight;
+                canvas.width = width;
+                canvas.height = height;
+            }
+            resizeCanvas();
+            window.addEventListener('resize', resizeCanvas);
+
+            // Live candlestick data
+            let data = [];
+            for (let i = 0; i < 120; i++) {
+                const open = 62000 + Math.random() * 8000;
+                const close = open + (Math.random() * 3000 - 1500);
+                data.push({
+                    open: open,
+                    high: Math.max(open, close) + Math.random() * 1200,
+                    low: Math.min(open, close) - Math.random() * 1200,
+                    close: close
+                });
+            }
+
+            // Floating coin logos
+            const coinSymbols = ['₿', 'Ξ', 'SOL', 'ADA', 'XRP', 'USDT'];
+            let coins = [];
+            for (let i = 0; i < 18; i++) {
+                coins.push({
+                    symbol: coinSymbols[Math.floor(Math.random() * coinSymbols.length)],
+                    x: Math.random() * width,
+                    y: Math.random() * height,
+                    size: 18 + Math.random() * 14,
+                    speedX: (Math.random() * 0.6 - 0.3),
+                    speedY: (Math.random() * 0.4 - 0.2),
+                    opacity: 0.25 + Math.random() * 0.3
+                });
+            }
+
+            let lastUpdate = Date.now();
+            let frame = 0;
+
+            function draw() {
+                ctx.clearRect(0, 0, width, height);
+                frame++;
+
+                const paddingLeft = 80;
+                const paddingRight = 80;
+                const chartWidth = width - paddingLeft - paddingRight;
+                const chartHeight = height * 0.75;
+                const startY = (height - chartHeight) / 2;
+
+                // Find min/max for scaling
+                const allHighs = data.map(d => d.high);
+                const allLows = data.map(d => d.low);
+                const maxPrice = Math.max(...allHighs) + 500;
+                const minPrice = Math.min(...allLows) - 500;
+                const priceRange = maxPrice - minPrice;
+
+                const stepX = chartWidth / (data.length - 1);
+
+                // Light grid
+                ctx.strokeStyle = '#e5e5e5';
+                ctx.lineWidth = 1;
+                for (let i = 0; i < 9; i++) {
+                    const y = startY + (chartHeight / 8) * i;
+                    ctx.beginPath();
+                    ctx.moveTo(paddingLeft, y);
+                    ctx.lineTo(width - paddingRight, y);
+                    ctx.stroke();
+                }
+
+                // Draw moving candlesticks (smooth live feel)
+                data.forEach((candle, i) => {
+                    const x = paddingLeft + i * stepX;
+                    
+                    const yOpen = startY + chartHeight - ((candle.open - minPrice) / priceRange) * chartHeight;
+                    const yClose = startY + chartHeight - ((candle.close - minPrice) / priceRange) * chartHeight;
+                    const yHigh = startY + chartHeight - ((candle.high - minPrice) / priceRange) * chartHeight;
+                    const yLow = startY + chartHeight - ((candle.low - minPrice) / priceRange) * chartHeight;
+
+                    // Wick
+                    ctx.strokeStyle = candle.close >= candle.open ? '#10b981' : '#ef4444';
+                    ctx.lineWidth = 1.8;
+                    ctx.beginPath();
+                    ctx.moveTo(x, yHigh);
+                    ctx.lineTo(x, yLow);
+                    ctx.stroke();
+
+                    // Body
+                    ctx.fillStyle = candle.close >= candle.open ? '#10b981' : '#ef4444';
+                    const bodyWidth = Math.max(6, stepX * 0.7);
+                    ctx.fillRect(x - bodyWidth/2, Math.min(yOpen, yClose), bodyWidth, Math.abs(yClose - yOpen));
+                });
+
+                // Y-axis numbers (professional price labels)
+                ctx.fillStyle = '#a3a3a3';
+                ctx.font = '500 13px Inter';
+                ctx.textAlign = 'right';
+                for (let i = 0; i < 6; i++) {
+                    const price = Math.round(maxPrice - (priceRange / 5) * i);
+                    const y = startY + (chartHeight / 5) * i;
+                    ctx.fillText(price.toLocaleString(), paddingLeft - 12, y + 5);
+                }
+
+                // Live price label (top-right, constantly updating)
+                const currentPrice = Math.round(data[data.length - 1].close);
+                ctx.fillStyle = '#10b981';
+                ctx.font = '600 22px Space Grotesk';
+                ctx.textAlign = 'left';
+                ctx.fillText(`$${currentPrice.toLocaleString()}`, width - paddingRight + 10, startY + 38);
+
+                ctx.font = '400 13px Inter';
+                ctx.fillStyle = '#a3a3a3';
+                ctx.fillText('LIVE • BTC / ETH', width - paddingRight + 10, startY + 62);
+
+                // Floating coin logos (moving smoothly around the entire background)
+                ctx.textAlign = 'center';
+                coins.forEach(coin => {
+                    // Move coins
+                    coin.x += coin.speedX;
+                    coin.y += coin.speedY;
+
+                    // Gentle bounce on edges
+                    if (coin.x < 40 || coin.x > width - 40) coin.speedX *= -1;
+                    if (coin.y < 40 || coin.y > height - 40) coin.speedY *= -1;
+
+                    // Very subtle pulse
+                    const pulse = Math.sin(frame / 12) * 0.15 + 1;
+
+                    ctx.globalAlpha = coin.opacity * pulse;
+                    ctx.font = `700 ${coin.size}px Inter`;
+                    ctx.fillStyle = '#000000';
+                    ctx.fillText(coin.symbol, coin.x, coin.y);
+                });
+                ctx.globalAlpha = 1;
+
+                // Update candlestick data smoothly (every ~900ms)
+                const now = Date.now();
+                if (now - lastUpdate > 900) {
+                    lastUpdate = now;
+                    // Remove oldest candle
+                    data.shift();
+                    // Add new live candle
+                    const last = data[data.length - 1];
+                    const open = last.close;
+                    const change = (Math.random() * 1800 - 900);
+                    const close = open + change;
+                    data.push({
+                        open: open,
+                        high: Math.max(open, close) + Math.random() * 900,
+                        low: Math.min(open, close) - Math.random() * 900,
+                        close: close
+                    });
+                }
+
+                requestAnimationFrame(draw);
+            }
+
+            draw();
+        }
+
+        function setYear() {
+            document.getElementById('year').textContent = new Date().getFullYear();
+        }
+
+        window.onload = function() {
+            createCandlestickBackground();
+            setYear();
+        };
+    </script>
+</body>
+</html>
